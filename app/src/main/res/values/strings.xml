@@ -15,4 +15,5 @@
     <string name="btnMultiplica">x</string>
     <string name="btndivide">÷</string>
     <string name="btnIgual">=</string>
+    <string name="btn0">0</string>
 </resources>
