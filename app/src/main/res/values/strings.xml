@@ -16,4 +16,6 @@
     <string name="btndivide">÷</string>
     <string name="btnIgual">=</string>
     <string name="btn0">0</string>
+    <string name="btnPunto">.</string>
+    <string name="btnBorrar">C</string>
 </resources>
